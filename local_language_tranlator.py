@@ -7,7 +7,7 @@ import streamlit as st
 import speech_recognition as sr
 
 
-tourist_dict = {
+tourist_dict ={
     "hello": "سلام",
     "how are you": "آپ کیسے ہیں؟",
     "thank you": "شکریہ",
@@ -55,3 +55,4 @@ if st.button(" Start Recording"):
         st.error(f" Could not reach recognition service: {e}")
     except Exception as ex:
         st.error(f"Unexpected error: {ex}")
+
